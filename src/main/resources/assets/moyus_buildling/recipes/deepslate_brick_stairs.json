@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "#  ",
+    "## ",
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "moyus_buildling:deepslate_bricks"
+    }
+  },
+  "result": {
+    "item": "moyus_buildling:deepslate_brick_stairs",
+    "count": 4
+  }
+}

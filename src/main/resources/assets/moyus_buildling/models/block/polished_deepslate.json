@@ -1,0 +1,6 @@
+{
+  "parent": "block/cube_all",
+  "textures": {
+    "all": "moyus_buildling:blocks/polished_deepslate"
+  }
+}

@@ -1,0 +1,34 @@
+# Blocks
+tile.deepslate.name=Deepslate
+tile.cobbled_deepslate.name=Cobbled Deepslate
+tile.polished_deepslate.name=Polished Deepslate
+tile.deepslate_bricks.name=Deepslate Bricks
+tile.deepslate_tiles.name=Deepslate Tiles
+tile.chiseled_deepslate.name=Chiseled Deepslate
+tile.cracked_deepslate_bricks.name=Cracked Deepslate Bricks
+tile.cracked_deepslate_tiles.name=Cracked Deepslate Tiles
+
+# Stairs
+tile.cobbled_deepslate_stairs.name=Cobbled Deepslate Stairs
+tile.polished_deepslate_stairs.name=Polished Deepslate Stairs
+tile.deepslate_brick_stairs.name=Deepslate Brick Stairs
+tile.deepslate_tile_stairs.name=Deepslate Tile Stairs
+
+# Slabs
+tile.cobbled_deepslate_slab.name=Cobbled Deepslate Slab
+tile.cobbled_deepslate_double_slab.name=Cobbled Deepslate Slab
+tile.polished_deepslate_slab.name=Polished Deepslate Slab
+tile.polished_deepslate_double_slab.name=Polished Deepslate Slab
+tile.deepslate_brick_slab.name=Deepslate Brick Slab
+tile.deepslate_brick_double_slab.name=Deepslate Brick Slab
+tile.deepslate_tile_slab.name=Deepslate Tile Slab
+tile.deepslate_tile_double_slab.name=Deepslate Tile Slab
+
+# Walls
+tile.cobbled_deepslate_wall.name=Cobbled Deepslate Wall
+tile.polished_deepslate_wall.name=Polished Deepslate Wall
+tile.deepslate_brick_wall.name=Deepslate Brick Wall
+tile.deepslate_tile_wall.name=Deepslate Tile Wall
+
+# Creative Tab
+itemGroup.moyus_buildling=Moyu's Building

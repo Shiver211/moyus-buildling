@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "normal": {
+      "model": "moyus_buildling:deepslate_bricks"
+    }
+  }
+}

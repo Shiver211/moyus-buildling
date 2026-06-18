@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "half=bottom": {
+      "model": "moyus_buildling:cobbled_deepslate_slab"
+    },
+    "half=top": {
+      "model": "moyus_buildling:cobbled_deepslate_slab_top"
+    }
+  }
+}

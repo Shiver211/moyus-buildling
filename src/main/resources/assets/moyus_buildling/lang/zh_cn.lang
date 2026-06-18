@@ -1,0 +1,34 @@
+# Blocks
+tile.deepslate.name=深板岩
+tile.cobbled_deepslate.name=深板岩圆石
+tile.polished_deepslate.name=磨制深板岩
+tile.deepslate_bricks.name=深板岩砖
+tile.deepslate_tiles.name=深板岩瓦
+tile.chiseled_deepslate.name=錾制深板岩
+tile.cracked_deepslate_bricks.name=裂纹深板岩砖
+tile.cracked_deepslate_tiles.name=裂纹深板岩瓦
+
+# Stairs
+tile.cobbled_deepslate_stairs.name=深板岩圆石楼梯
+tile.polished_deepslate_stairs.name=磨制深板岩楼梯
+tile.deepslate_brick_stairs.name=深板岩砖楼梯
+tile.deepslate_tile_stairs.name=深板岩瓦楼梯
+
+# Slabs
+tile.cobbled_deepslate_slab.name=深板岩圆石台阶
+tile.cobbled_deepslate_double_slab.name=深板岩圆石台阶
+tile.polished_deepslate_slab.name=磨制深板岩台阶
+tile.polished_deepslate_double_slab.name=磨制深板岩台阶
+tile.deepslate_brick_slab.name=深板岩砖台阶
+tile.deepslate_brick_double_slab.name=深板岩砖台阶
+tile.deepslate_tile_slab.name=深板岩瓦台阶
+tile.deepslate_tile_double_slab.name=深板岩瓦台阶
+
+# Walls
+tile.cobbled_deepslate_wall.name=深板岩圆石墙
+tile.polished_deepslate_wall.name=磨制深板岩墙
+tile.deepslate_brick_wall.name=深板岩砖墙
+tile.deepslate_tile_wall.name=深板岩瓦墙
+
+# Creative Tab
+itemGroup.moyus_buildling=墨羽千寻的建筑方块

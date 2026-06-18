@@ -1,0 +1,6 @@
+{
+  "parent": "block/wall_inventory",
+  "textures": {
+    "wall": "moyus_buildling:blocks/deepslate_bricks"
+  }
+}

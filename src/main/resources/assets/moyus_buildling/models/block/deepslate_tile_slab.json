@@ -1,0 +1,8 @@
+{
+  "parent": "block/half_slab",
+  "textures": {
+    "bottom": "moyus_buildling:blocks/deepslate_tiles",
+    "top": "moyus_buildling:blocks/deepslate_tiles",
+    "side": "moyus_buildling:blocks/deepslate_tiles"
+  }
+}
